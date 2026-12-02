@@ -7,7 +7,7 @@ about:
   latestVersion: "0.11.3"
   latestRelease: "0.11.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:11:18Z
+  collectedAt: 2026-12-02T21:53:29Z
 timeline:
   created: 2013-04-06
   lastCommit: 2026-11-17
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-10
   lastPrerelease: 
 popularity:
-  star: 15361
+  star: 15363
   watcher: 133
-  fork: 939
+  fork: 940
   release: 40
   contributor: 461
-  pullRequest: 1447
+  pullRequest: 1448
   issue: 723
 language:
   Python: 144664
@@ -28,63 +28,63 @@ language:
 totalBytes: 145683
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
     mergedPR: 3
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 4
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 1
     mergedPR: 3
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 4
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 2
     mergedPR: 4
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 6
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 5
     mergedPR: 12
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 2
     commit: 17
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 7
     mergedPR: 40
-    openPR: 2
+    openPR: 3
     closedIssue: 2
     openIssue: 9
     commit: 46
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 18
     mergedPR: 104
-    openPR: 2
+    openPR: 3
     closedIssue: 11
     openIssue: 15
     commit: 149
 total:
   release: 40
   mergedPR: 1073
-  openPR: 11
+  openPR: 12
   closedIssue: 443
   openIssue: 280
   commit: 2474
 ---
 path: /home/runner/.x-repo/github.com/lra/mackup
-collectedAt: 2026-12-01T16:11:19Z
+collectedAt: 2026-12-02T21:53:29Z
 loc:
   ForgeConfig:
     code: 3606
