@@ -14,12 +14,12 @@ x install mackup
 
 ## Code insight
 
-Total: **6,705** lines of code across **645** files in the top 5 languages.
+Total: **6,965** lines of code across **649** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| ForgeConfig | 3,606 | 17 | 683 | 624 |
-| Python | 2,757 | 513 | 753 | 18 |
+| ForgeConfig | 3,612 | 17 | 684 | 625 |
+| Python | 3,011 | 537 | 805 | 21 |
 | Toml | 146 | 2 | 11 | 1 |
 | Svg | 132 | 19 | 21 | 1 |
 | Makefile | 33 | 4 | 10 | 1 |
@@ -31,45 +31,36 @@ Total: **6,705** lines of code across **645** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.11.3` (2026-11-10)
-- **Last commit**: 2026-11-17
+- **Latest**: `0.11.4` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 15,363 · **Forks**: 940 · **Open issues**: 723 · **Contributors**: 461
+- **Stars**: 15,362 · **Forks**: 940 · **Open issues**: 723 · **Contributors**: 462
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 1073 · **Open PRs**: 12 · **Closed issues**: 443 · **Open issues**: 280 · **Commits**: 2474
+- **Releases**: 41 · **Merged PRs**: 1076 · **Open PRs**: 11 · **Closed issues**: 443 · **Open issues**: 280 · **Commits**: 2478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 3 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-03 | 1 | 3 | 1 | 0 | 0 | 4 |
-| 90d | 2026-09-03 | 2 | 4 | 1 | 0 | 0 | 6 |
-| last180d | 2026-06-05 | 5 | 12 | 1 | 0 | 2 | 17 |
-| 360d | 2025-12-07 | 7 | 40 | 3 | 2 | 9 | 46 |
-| last720d | 2024-12-12 | 18 | 104 | 3 | 11 | 15 | 149 |
+| 30d | 2026-11-04 | 2 | 6 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-05 | 2 | 6 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-05 | 3 | 7 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-07 | 6 | 15 | 0 | 0 | 2 | 21 |
+| 360d | 2025-12-09 | 8 | 43 | 2 | 2 | 9 | 50 |
+| last720d | 2024-12-14 | 19 | 107 | 2 | 11 | 15 | 153 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [default.gitignore](https://github.com/lra/mackup/releases/download/0.11.3/default.gitignore) | 1 B | `other` |
-| [mackup-0.11.3-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.11.3/mackup-0.11.3-py3-none-any.whl) | 204.5 KiB | `other` |
-| [mackup-0.11.3.tar.gz](https://github.com/lra/mackup/releases/download/0.11.3/mackup-0.11.3.tar.gz) | 168.7 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/mackup). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.11.3` | ✅ latest |
-| Nix unstable | `0.11.3` | ✅ latest |
+| [default.gitignore](https://github.com/lra/mackup/releases/download/0.11.4/default.gitignore) | 1 B | `other` |
+| [mackup-0.11.4-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4-py3-none-any.whl) | 205.3 KiB | `other` |
+| [mackup-0.11.4.tar.gz](https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4.tar.gz) | 172.0 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -80,4 +71,4 @@ Install metadata for mackup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:53:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:09:29Z._
