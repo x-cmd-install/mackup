@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1,
       "digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-03T00:08:23Z",
       "updated_at": "2026-12-03T00:08:23Z",
       "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/default.gitignore"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 210272,
       "digest": "sha256:51894db82df8784d9f9a3d969aef831549581fa836b0081ce4bb7905b86dba3d",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-03T00:08:23Z",
       "updated_at": "2026-12-03T00:08:23Z",
       "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 176082,
       "digest": "sha256:aabdf31c42301051f4a3452e87b83d52e767e9b347e1b59869300b6df64d3cdb",
-      "download_count": 10,
+      "download_count": 14,
       "created_at": "2026-12-03T00:08:23Z",
       "updated_at": "2026-12-03T00:08:23Z",
       "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4.tar.gz"

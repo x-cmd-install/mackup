@@ -57,7 +57,7 @@
 - repo: homebrew
   srcname: mackup
   visiblename: mackup
-  version: 0.11.3
+  version: 0.11.4
   origversion: null
   status: newest
   summary: Keep your Mac's application settings in sync
@@ -126,12 +126,23 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - AGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: mackup
+  visiblename: mackup
+  version: 0.11.3
+  origversion: null
+  status: outdated
+  summary: Tool to keep your application settings in sync (OS X/Linux)
+  maintainers:
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: mackup
   visiblename: mackup
   version: 0.11.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool to keep your application settings in sync (OS X/Linux)
   maintainers:
     - valentinobocchetti59@gmail.com
