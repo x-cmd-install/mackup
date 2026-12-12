@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 210272,
       "digest": "sha256:51894db82df8784d9f9a3d969aef831549581fa836b0081ce4bb7905b86dba3d",
-      "download_count": 33,
+      "download_count": 37,
       "created_at": "2026-12-03T00:08:23Z",
       "updated_at": "2026-12-03T00:08:23Z",
       "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4-py3-none-any.whl"
