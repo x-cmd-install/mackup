@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: mackup
+  visiblename: mackup
+  version: 0.9.5
+  origversion: null
+  status: outdated
+  summary: Tool to keep your application settings in sync (OS X/Linux)
+  maintainers:
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - AGPL-3.0-only
 - repo: alt_p11
   srcname: mackup
   binnames:
@@ -104,17 +115,6 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - AGPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: mackup
-  visiblename: mackup
-  version: 0.9.5
-  origversion: null
-  status: outdated
-  summary: Tool to keep your application settings in sync (OS X/Linux)
-  maintainers:
-    - valentinobocchetti59@gmail.com
-  licenses:
-    - AGPL-3.0-only
 - repo: nix_stable_26_05
   srcname: mackup
   visiblename: mackup
@@ -140,9 +140,9 @@
 - repo: nix_unstable
   srcname: mackup
   visiblename: mackup
-  version: 0.11.3
+  version: 0.11.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Tool to keep your application settings in sync (OS X/Linux)
   maintainers:
     - valentinobocchetti59@gmail.com
