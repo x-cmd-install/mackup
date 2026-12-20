@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/lra/mackup/releases/467065398",
-  "assets_url": "https://api.github.com/repos/lra/mackup/releases/467065398/assets",
-  "upload_url": "https://uploads.github.com/repos/lra/mackup/releases/467065398/assets{?name,label}",
-  "html_url": "https://github.com/lra/mackup/releases/tag/0.11.4",
-  "id": 467065398,
+  "url": "https://api.github.com/repos/lra/mackup/releases/489325341",
+  "assets_url": "https://api.github.com/repos/lra/mackup/releases/489325341/assets",
+  "upload_url": "https://uploads.github.com/repos/lra/mackup/releases/489325341/assets{?name,label}",
+  "html_url": "https://github.com/lra/mackup/releases/tag/0.12.0",
+  "id": 489325341,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAI1gjs4b1to2",
-  "tag_name": "0.11.4",
+  "node_id": "RE_kwDOAI1gjs4dKoMd",
+  "tag_name": "0.12.0",
   "target_commitish": "master",
-  "name": "0.11.4",
+  "name": "0.12.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-03T00:06:48Z",
-  "updated_at": "2026-12-03T00:08:24Z",
-  "published_at": "2026-12-03T00:08:24Z",
+  "created_at": "2026-12-19T18:10:29Z",
+  "updated_at": "2026-12-19T18:13:51Z",
+  "published_at": "2026-12-19T18:11:17Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/lra/mackup/releases/assets/824704767",
-      "id": 824704767,
-      "node_id": "RA_kwDOAI1gjs4xJ_7_",
+      "url": "https://api.github.com/repos/lra/mackup/releases/assets/907115921",
+      "id": 907115921,
+      "node_id": "RA_kwDOAI1gjs42EX2R",
       "name": "default.gitignore",
       "label": ".gitignore",
       "uploader": {
@@ -67,16 +67,16 @@
       "state": "uploaded",
       "size": 1,
       "digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
-      "download_count": 15,
-      "created_at": "2026-12-03T00:08:23Z",
-      "updated_at": "2026-12-03T00:08:23Z",
-      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/default.gitignore"
+      "download_count": 0,
+      "created_at": "2026-12-19T18:11:16Z",
+      "updated_at": "2026-12-19T18:11:17Z",
+      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.12.0/default.gitignore"
     },
     {
-      "url": "https://api.github.com/repos/lra/mackup/releases/assets/824704768",
-      "id": 824704768,
-      "node_id": "RA_kwDOAI1gjs4xJ_8A",
-      "name": "mackup-0.11.4-py3-none-any.whl",
+      "url": "https://api.github.com/repos/lra/mackup/releases/assets/907115922",
+      "id": 907115922,
+      "node_id": "RA_kwDOAI1gjs42EX2S",
+      "name": "mackup-0.12.0-py3-none-any.whl",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,18 +101,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 210272,
-      "digest": "sha256:51894db82df8784d9f9a3d969aef831549581fa836b0081ce4bb7905b86dba3d",
-      "download_count": 66,
-      "created_at": "2026-12-03T00:08:23Z",
-      "updated_at": "2026-12-03T00:08:23Z",
-      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4-py3-none-any.whl"
+      "size": 210849,
+      "digest": "sha256:6690f839bb8871dc7fc7e853a619455777ddf230e2127c0d6eded1c44c3259eb",
+      "download_count": 1,
+      "created_at": "2026-12-19T18:11:16Z",
+      "updated_at": "2026-12-19T18:11:17Z",
+      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/lra/mackup/releases/assets/824704769",
-      "id": 824704769,
-      "node_id": "RA_kwDOAI1gjs4xJ_8B",
-      "name": "mackup-0.11.4.tar.gz",
+      "url": "https://api.github.com/repos/lra/mackup/releases/assets/907115924",
+      "id": 907115924,
+      "node_id": "RA_kwDOAI1gjs42EX2U",
+      "name": "mackup-0.12.0.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -137,16 +137,16 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 176082,
-      "digest": "sha256:aabdf31c42301051f4a3452e87b83d52e767e9b347e1b59869300b6df64d3cdb",
-      "download_count": 15,
-      "created_at": "2026-12-03T00:08:23Z",
-      "updated_at": "2026-12-03T00:08:23Z",
-      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4.tar.gz"
+      "size": 178376,
+      "digest": "sha256:0d9b35ef61bdee2cdc8971f3e577eac9dfa8526e4fbba2c469a15cfb522f1171",
+      "download_count": 2,
+      "created_at": "2026-12-19T18:11:17Z",
+      "updated_at": "2026-12-19T18:11:17Z",
+      "browser_download_url": "https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/lra/mackup/tarball/0.11.4",
-  "zipball_url": "https://api.github.com/repos/lra/mackup/zipball/0.11.4",
-  "body": "## What's Changed\n* fix(restore): don't crash on a broken symlink in the home folder by @pcbeingused33 in https://github.com/lra/mackup/pull/2205\n* Fail cleanly on an unsupported app in applications_to_sync by @anishpentyala in https://github.com/lra/mackup/pull/2206\n* Fix custom apps in dry runs and app names with capitals in the config by @lra in https://github.com/lra/mackup/pull/2207\n* ci: add CI workflow to run ty type checks by @lra in https://github.com/lra/mackup/pull/2208\n\n## New Contributors\n* @pcbeingused33 made their first contribution in https://github.com/lra/mackup/pull/2205\n* @anishpentyala made their first contribution in https://github.com/lra/mackup/pull/2206\n\n**Full Changelog**: https://github.com/lra/mackup/compare/0.11.3...0.11.4",
-  "mentions_count": 3
+  "tarball_url": "https://api.github.com/repos/lra/mackup/tarball/0.12.0",
+  "zipball_url": "https://api.github.com/repos/lra/mackup/zipball/0.12.0",
+  "body": "## What's Changed\r\n\r\n* Restrict app file names, allow any text in display names by @lra in https://github.com/lra/mackup/pull/2212\r\n* Don't hang on macOS when deleting a folder with a named pipe by @lra in https://github.com/lra/mackup/pull/2213\r\n\r\n## Breaking changes\r\n\r\n- The file name of a custom app can only contain lowercase letters (`a-z`), digits and dashes. Rename files like `MyApp.cfg` or `my_app.cfg`, in your Mackup folder too, and update their name in `.mackup.cfg`.\r\n- `telegram_macos` is now `telegram-macos`, and `b-ryan_powerline-shell` is now `b-ryan-powerline-shell`. Update them in `.mackup.cfg`, and upgrade machines that share it together.\r\n- An unsupported name in `applications_to_ignore` now stops Mackup, like in `applications_to_sync`.\r\n- If you rename a custom app to the name of a bundled one, like `vim.cfg`, it replaces the bundled app.\r\n- The display name of an app is now plain text, so `100%% Local` is displayed with both percent signs.\r\n\r\n**Full Changelog**: https://github.com/lra/mackup/compare/0.11.4...0.12.0",
+  "mentions_count": 1
 }
