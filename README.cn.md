@@ -14,12 +14,12 @@ x install mackup
 
 ## 代码洞察
 
-合计: **6,965** 行代码（覆盖前 5 种语言、共 **649** 个文件）。
+合计: **7,135** 行代码（覆盖前 5 种语言、共 **649** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | ForgeConfig | 3,612 | 17 | 684 | 625 |
-| Python | 3,011 | 537 | 805 | 21 |
+| Python | 3,181 | 551 | 840 | 21 |
 | Toml | 146 | 2 | 11 | 1 |
 | Svg | 132 | 19 | 21 | 1 |
 | Makefile | 33 | 4 | 10 | 1 |
@@ -41,45 +41,36 @@ x install mackup
 
 ## 发布
 
-- **最新版本**: `0.11.4` (2026-12-03)
-- **最近提交**: 2026-12-03
+- **最新版本**: `0.12.0` (2026-12-19)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 15,373 · **Fork**: 938 · **开放 issue**: 723 · **贡献者**: 462
+- **Star**: 15,374 · **Fork**: 939 · **开放 issue**: 723 · **贡献者**: 461
 
 ## 累计统计
 
-- **发布数**: 41 · **已合并 PR**: 1076 · **开放 PR**: 13 · **已关闭 issue**: 443 · **开放 issue**: 280 · **提交数**: 2478
+- **发布数**: 42 · **已合并 PR**: 1078 · **开放 PR**: 13 · **已关闭 issue**: 443 · **开放 issue**: 280 · **提交数**: 2481
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 3 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-20 | 2 | 6 | 2 | 0 | 0 | 8 |
-| 90d | 2026-09-20 | 2 | 6 | 2 | 0 | 0 | 8 |
-| last180d | 2026-06-22 | 3 | 7 | 2 | 0 | 2 | 10 |
-| 360d | 2025-12-24 | 8 | 41 | 4 | 2 | 9 | 49 |
-| last720d | 2024-12-29 | 19 | 107 | 4 | 11 | 15 | 153 |
+| 30d | 2026-11-20 | 2 | 5 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-21 | 3 | 8 | 2 | 0 | 0 | 11 |
+| 90d | 2026-09-21 | 3 | 8 | 2 | 0 | 0 | 11 |
+| last180d | 2026-06-23 | 4 | 9 | 2 | 0 | 2 | 13 |
+| 360d | 2025-12-25 | 9 | 43 | 4 | 2 | 9 | 52 |
+| last720d | 2024-12-30 | 20 | 109 | 4 | 11 | 15 | 156 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [default.gitignore](https://github.com/lra/mackup/releases/download/0.11.4/default.gitignore) | 1 B | `other` |
-| [mackup-0.11.4-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4-py3-none-any.whl) | 205.3 KiB | `other` |
-| [mackup-0.11.4.tar.gz](https://github.com/lra/mackup/releases/download/0.11.4/mackup-0.11.4.tar.gz) | 172.0 KiB | `native/unknown` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mackup) 上共有 **13** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.11.4` | ✅ latest |
-| Nix unstable | `0.11.4` | ✅ latest |
+| [default.gitignore](https://github.com/lra/mackup/releases/download/0.12.0/default.gitignore) | 1 B | `other` |
+| [mackup-0.12.0-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0-py3-none-any.whl) | 205.9 KiB | `other` |
+| [mackup-0.12.0.tar.gz](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0.tar.gz) | 174.2 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -90,4 +81,4 @@ mackup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:04:37Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T04:52:25Z._
