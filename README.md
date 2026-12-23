@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,376 · **Forks**: 939 · **Open issues**: 723 · **Contributors**: 461
+- **Stars**: 15,377 · **Forks**: 938 · **Open issues**: 723 · **Contributors**: 461
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 5 | 2 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 8 | 2 | 0 | 0 | 11 |
-| 90d | 2026-09-23 | 3 | 8 | 2 | 0 | 0 | 11 |
-| last180d | 2026-06-25 | 4 | 9 | 2 | 0 | 1 | 13 |
-| 360d | 2025-12-27 | 9 | 43 | 4 | 2 | 9 | 52 |
-| last720d | 2025-01-01 | 20 | 109 | 4 | 11 | 15 | 156 |
+| 30d | 2026-11-23 | 2 | 5 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-24 | 3 | 8 | 2 | 0 | 0 | 11 |
+| 90d | 2026-09-24 | 3 | 8 | 2 | 0 | 0 | 11 |
+| last180d | 2026-06-26 | 4 | 9 | 2 | 0 | 1 | 13 |
+| 360d | 2025-12-28 | 9 | 43 | 4 | 2 | 9 | 52 |
+| last720d | 2025-01-02 | 20 | 107 | 4 | 11 | 15 | 156 |
 
 ## Release assets
 
@@ -71,15 +71,6 @@ Lowest-scoring checks:
 | [default.gitignore](https://github.com/lra/mackup/releases/download/0.12.0/default.gitignore) | 1 B | `other` |
 | [mackup-0.12.0-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0-py3-none-any.whl) | 205.9 KiB | `other` |
 | [mackup-0.12.0.tar.gz](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0.tar.gz) | 174.2 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/mackup). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.12.0` | ✅ latest |
-| Nix unstable | `0.11.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +81,4 @@ Install metadata for mackup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:37:39Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:26Z._

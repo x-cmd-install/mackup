@@ -47,7 +47,7 @@ x install mackup
 
 ## 流行度
 
-- **Star**: 15,376 · **Fork**: 939 · **开放 issue**: 723 · **贡献者**: 461
+- **Star**: 15,377 · **Fork**: 938 · **开放 issue**: 723 · **贡献者**: 461
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install mackup
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 5 | 2 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 8 | 2 | 0 | 0 | 11 |
-| 90d | 2026-09-23 | 3 | 8 | 2 | 0 | 0 | 11 |
-| last180d | 2026-06-25 | 4 | 9 | 2 | 0 | 1 | 13 |
-| 360d | 2025-12-27 | 9 | 43 | 4 | 2 | 9 | 52 |
-| last720d | 2025-01-01 | 20 | 109 | 4 | 11 | 15 | 156 |
+| 30d | 2026-11-23 | 2 | 5 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-24 | 3 | 8 | 2 | 0 | 0 | 11 |
+| 90d | 2026-09-24 | 3 | 8 | 2 | 0 | 0 | 11 |
+| last180d | 2026-06-26 | 4 | 9 | 2 | 0 | 1 | 13 |
+| 360d | 2025-12-28 | 9 | 43 | 4 | 2 | 9 | 52 |
+| last720d | 2025-01-02 | 20 | 107 | 4 | 11 | 15 | 156 |
 
 ## Release 资产
 
@@ -71,15 +71,6 @@ x install mackup
 | [default.gitignore](https://github.com/lra/mackup/releases/download/0.12.0/default.gitignore) | 1 B | `other` |
 | [mackup-0.12.0-py3-none-any.whl](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0-py3-none-any.whl) | 205.9 KiB | `other` |
 | [mackup-0.12.0.tar.gz](https://github.com/lra/mackup/releases/download/0.12.0/mackup-0.12.0.tar.gz) | 174.2 KiB | `native/unknown` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mackup) 上共有 **13** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.12.0` | ✅ latest |
-| Nix unstable | `0.11.4` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -90,4 +81,4 @@ mackup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:37:39Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:54:27Z._
