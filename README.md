@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,376 · **Forks**: 939 · **Open issues**: 723 · **Contributors**: 461
+- **Stars**: 15,377 · **Forks**: 942 · **Open issues**: 723 · **Contributors**: 461
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 1078 · **Open PRs**: 16 · **Closed issues**: 443 · **Open issues**: 280 · **Commits**: 2481
+- **Releases**: 42 · **Merged PRs**: 1078 · **Open PRs**: 19 · **Closed issues**: 443 · **Open issues**: 280 · **Commits**: 2481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 5 | 5 | 0 | 0 | 7 |
-| last60d | 2026-10-27 | 3 | 8 | 5 | 0 | 0 | 11 |
-| 90d | 2026-09-27 | 3 | 8 | 5 | 0 | 0 | 11 |
-| last180d | 2026-06-29 | 4 | 9 | 5 | 0 | 1 | 13 |
-| 360d | 2025-12-31 | 9 | 43 | 7 | 2 | 9 | 52 |
-| last720d | 2025-01-05 | 20 | 107 | 7 | 11 | 15 | 154 |
+| 30d | 2026-11-27 | 2 | 5 | 8 | 0 | 0 | 7 |
+| last60d | 2026-10-28 | 3 | 8 | 8 | 0 | 0 | 11 |
+| 90d | 2026-09-28 | 3 | 8 | 8 | 0 | 0 | 11 |
+| last180d | 2026-06-30 | 4 | 9 | 8 | 0 | 1 | 13 |
+| 360d | 2026-01-01 | 9 | 43 | 10 | 2 | 9 | 52 |
+| last720d | 2025-01-06 | 20 | 107 | 10 | 11 | 15 | 154 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for mackup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:52:25Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:00Z._
