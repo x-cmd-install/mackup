@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: mackup
+  visiblename: mackup
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Keep your Mac's application settings in sync
 - repo: alt_p11
   srcname: mackup
   binnames:
@@ -20,9 +27,9 @@
     - mackup
     - python3-module-mackup
   visiblename: mackup
-  version: 0.11.2
-  origversion: 0.11.2-alt1
-  status: outdated
+  version: 0.12.0
+  origversion: 0.12.0-alt1
+  status: newest
   summary: Keep your application settings in sync
   maintainers:
     - amakeenk@altlinux.org
@@ -60,13 +67,6 @@
   version: 0.12.0
   origversion: null
   status: newest
-  summary: Keep your Mac's application settings in sync
-- repo: homebrew
-  srcname: mackup
-  visiblename: mackup
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Keep your Mac's application settings in sync
 - repo: macports
   srcname: sysutils/mackup
@@ -148,3 +148,27 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: vaur
+  srcname: mackup
+  binname: mackup
+  visiblename: mackup
+  version: 0.11.1
+  origversion: 0.11.1-1
+  status: outdated
+  summary: a small Python utitlity to keep your application settings in sync.
+  maintainers:
+    - magicandwires@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: mackup-git
+  binname: mackup-git
+  visiblename: mackup-git
+  version: 0.8.24
+  origversion: 0.8.24-1
+  status: rolling
+  summary: a small Python utitlity to keep your application settings in sync.
+  maintainers:
+    - zondan@aur
+  licenses:
+    - GPL3
